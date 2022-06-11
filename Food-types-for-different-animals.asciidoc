@@ -1,0 +1,19 @@
+NOTE: the stuff used to feed and breed animals may change in future versions of minecraft or with mods
+
+[options="header"]
+|=======================
+| Animal | Food | Notes
+| bees | flowers | 
+| chicken | seeds of wheat, beetroots, melons, pumpkins |
+| cats | raw fish: cod and salmon |
+| cows | wheat |
+| donkeys  | golden apple, enchanted golden apple, golden carrot | can be used for feeding of befriended horses only! 
+| horses  | golden apple, enchanted golden apple, golden carrot | can be used for feeding of befriended horses only! 
+| llamas | golden apple, enchanted golden apple, golden carrot | can be used for feeding of befriended horses only! 
+| ocelots | raw fish: cod and salmon |
+| pigs | carrots, potatoes, and beetroots |
+| rabbits | carrots, golden carrots, dandelions |
+| sheep | wheat |
+| turtles | seagrass |
+| wolves | any meat and fish and even rotten flesh |
+|=======================
