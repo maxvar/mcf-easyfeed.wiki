@@ -8,11 +8,12 @@ Generally the goal can be inserted in base animal classes at the end of `initGoa
 Whole picture
 |=======================
 | Animal | Class | Mix in | Priority | food check | range | speed 
+| axolotl | | | | `stack.isIn(ItemTags.AXOLOTL_TEMPT_ITEMS)` | |
 | bees | `BeeEntity` | `initGoals` | 3 | `stack.isIn(ItemTags.FLOWERS)` | 10 | 1.25
 | cats | `CatEntity` | `initGoals` | 3 | `Ingredient.ofItems(Items.COD, Items.SALMON)` | 10 | 0.6 
 | chicken | `ChickenEntity` | `initGoals` | 3 | `Ingredient.ofItems(Items.WHEAT_SEEDS, Items.MELON_SEEDS, Items.PUMPKIN_SEEDS, Items.BEETROOT_SEEDS)` | 6 | 1 
 | cows | `CowEntity` | `initGoals` | 3 | `Ingredient.ofItems(Items.WHEAT)` | 6 | 1.25
-| donkeys | DonkeyEntity ← AbstractDonkeyEntity ← AbstractHorseEntity | | | | |
+| donkeys horses | DonkeyEntity ← AbstractDonkeyEntity ← AbstractHorseEntity | | | `Ingredient.ofItems(Items.WHEAT, Items.SUGAR, Blocks.HAY_BLOCK.asItem(), Items.APPLE, Items.GOLDEN_CARROT, Items.GOLDEN_APPLE, Items.ENCHANTED_GOLDEN_APPLE)` | |
 | foxes | ??? | | | `stack.isIn(ItemTags.FOX_FOOD)` | |
 | frogs | ??? | | | `Ingredient.ofItems(Items.SLIME_BALL)` | |
 | hoglins | | | | `stack.isOf(Items.CRIMSON_FUNGUS)` | |
@@ -20,7 +21,10 @@ Whole picture
 | ocelots | | | | `Ingredient.ofItems(Items.COD, Items.SALMON)` | |
 | pandas | | | | `stack.isOf(Blocks.BAMBOO.asItem())` | |
 | parrots | | | | (cannot be bred) | |
-|  | | | | | |
-|  | | | | | |
-| horses | | | | | |
+| pigs | | | | `Ingredient.ofItems(Items.CARROT, Items.POTATO, Items.BEETROOT)` | |
+| polar bears | | | | `false` | |
+| rabbits | | | | `stack.isOf(Items.CARROT) || stack.isOf(Items.GOLDEN_CARROT) || stack.isOf(Blocks.DANDELION.asItem())` | |
+| striders | | | | `Ingredient.ofItems(Items.WARPED_FUNGUS)` | |
+| turtles | | | | `stack.isOf(Blocks.SEAGRASS.asItem())` | |
+| wolves | | | | `item.isFood() && item.getFoodComponent().isMeat()` | |
 |=======================
