@@ -1,0 +1,20 @@
+Breaking changes that are immediately visible
+
+Horses now descend from `AbstractHorseEntity` where swimming and tempting are moved to separate `initCustomGoals` method
+(will need to mix in there)
+
+Generally the goal can be inserted in base animal classes at the end of `initGoals` method with priority equal to `TemptGoal`.
+
+Whole picture
+|=======================
+| Animal | Class | Mix in | Priority | food check | range | speed 
+| bees | `BeeEntity` | `initGoals` | 3 | `stack.isIn(ItemTags.FLOWERS)` | 10 | 1.25
+| cats | `CatEntity` | `initGoals` | 3 | `Ingredient.ofItems(Items.COD, Items.SALMON)` | 10 | 0.6 
+| chicken | `ChickenEntity` | `initGoals` | 3 | `Ingredient.ofItems(Items.WHEAT_SEEDS, Items.MELON_SEEDS, Items.PUMPKIN_SEEDS, Items.BEETROOT_SEEDS)` | 6 | 1 
+| cows | `CowEntity` | `initGoals` | 3 | `Ingredient.ofItems(Items.WHEAT)` | 6 | 1.25
+| donkeys | DonkeyEntity ← AbstractDonkeyEntity ← AbstractHorseEntity | | | | |
+| foxes | | | | | |
+| | | | | | |
+| | | | | | |
+| horses | | | | | |
+|=======================
