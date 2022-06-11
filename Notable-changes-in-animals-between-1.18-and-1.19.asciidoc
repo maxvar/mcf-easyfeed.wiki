@@ -13,8 +13,8 @@ Whole picture
 | chicken | `ChickenEntity` | `initGoals` | 3 | `Ingredient.ofItems(Items.WHEAT_SEEDS, Items.MELON_SEEDS, Items.PUMPKIN_SEEDS, Items.BEETROOT_SEEDS)` | 6 | 1 
 | cows | `CowEntity` | `initGoals` | 3 | `Ingredient.ofItems(Items.WHEAT)` | 6 | 1.25
 | donkeys | DonkeyEntity ← AbstractDonkeyEntity ← AbstractHorseEntity | | | | |
-| foxes | | | | | |
-| | | | | | |
+| foxes | ??? | | | | |
+| frogs | ??? | | | `Ingredient.ofItems(Items.SLIME_BALL)` | |
 | | | | | | |
 | horses | | | | | |
 |=======================
