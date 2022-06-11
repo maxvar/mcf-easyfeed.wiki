@@ -18,13 +18,14 @@ Whole picture
 | frogs | ??? | | | `Ingredient.ofItems(Items.SLIME_BALL)` | |
 | hoglins | | | | `stack.isOf(Items.CRIMSON_FUNGUS)` | |
 | llamas | `LlamaEntity` | `initGoals` | 5 | `Ingredient.ofItems(Items.WHEAT, Blocks.HAY_BLOCK.asItem())` | 6 | 1.25
-| ocelots | | | | `Ingredient.ofItems(Items.COD, Items.SALMON)` | |
+| ocelots | `OcelotEntity` | `initGoals` | 3 | `Ingredient.ofItems(Items.COD, Items.SALMON)` | 10 | 0.6
 | pandas | | | | `stack.isOf(Blocks.BAMBOO.asItem())` | |
 | parrots | | | | (cannot be bred) | |
-| pigs | | | | `Ingredient.ofItems(Items.CARROT, Items.POTATO, Items.BEETROOT)` | |
+| pigs | `PigEntity`| `initGoals` | 4 | `Ingredient.ofItems(Items.CARROT, Items.POTATO, Items.BEETROOT)` | 6 | 1.2
 | polar bears | | | | `false` | |
-| rabbits | | | | `stack.isOf(Items.CARROT) or stack.isOf(Items.GOLDEN_CARROT) or stack.isOf(Blocks.DANDELION.asItem())` | |
+| rabbits | `RabbitEntity` | `initGoals` | 3 | `stack.isOf(Items.CARROT) or stack.isOf(Items.GOLDEN_CARROT) or stack.isOf(Blocks.DANDELION.asItem())` | 10 | 1
+| sheep | `SheepEntity` | `initGoals` | 3 | `Ingredient.ofItems(Items.WHEAT)` (base) | 6 | 1.1
 | striders | | | | `Ingredient.ofItems(Items.WARPED_FUNGUS)` | |
-| turtles | | | | `stack.isOf(Blocks.SEAGRASS.asItem())` | |
+| turtles | `TurtleEntity` | `initGoals` | 2 | `stack.isOf(Blocks.SEAGRASS.asItem())` | 8 | 1.1
 | wolves | `WolfEntity` | `initGoals` | 7 | `item.isFood() && item.getFoodComponent().isMeat()` | 8 | 1
 |=======================
