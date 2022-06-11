@@ -13,8 +13,14 @@ Whole picture
 | chicken | `ChickenEntity` | `initGoals` | 3 | `Ingredient.ofItems(Items.WHEAT_SEEDS, Items.MELON_SEEDS, Items.PUMPKIN_SEEDS, Items.BEETROOT_SEEDS)` | 6 | 1 
 | cows | `CowEntity` | `initGoals` | 3 | `Ingredient.ofItems(Items.WHEAT)` | 6 | 1.25
 | donkeys | DonkeyEntity ← AbstractDonkeyEntity ← AbstractHorseEntity | | | | |
-| foxes | ??? | | | | |
+| foxes | ??? | | | `stack.isIn(ItemTags.FOX_FOOD)` | |
 | frogs | ??? | | | `Ingredient.ofItems(Items.SLIME_BALL)` | |
-| | | | | | |
+| hoglins | | | | `stack.isOf(Items.CRIMSON_FUNGUS)` | |
+| llamas | | | | `Ingredient.ofItems(Items.WHEAT, Blocks.HAY_BLOCK.asItem())` | |
+| ocelots | | | | `Ingredient.ofItems(Items.COD, Items.SALMON)` | |
+| pandas | | | | `stack.isOf(Blocks.BAMBOO.asItem())` | |
+| parrots | | | | (cannot be bred) | |
+|  | | | | | |
+|  | | | | | |
 | horses | | | | | |
 |=======================
