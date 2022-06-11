@@ -17,14 +17,14 @@ Whole picture
 | foxes | ??? | | | `stack.isIn(ItemTags.FOX_FOOD)` | |
 | frogs | ??? | | | `Ingredient.ofItems(Items.SLIME_BALL)` | |
 | hoglins | | | | `stack.isOf(Items.CRIMSON_FUNGUS)` | |
-| llamas | | | | `Ingredient.ofItems(Items.WHEAT, Blocks.HAY_BLOCK.asItem())` | |
+| llamas | `LlamaEntity` | `initGoals` | 5 | `Ingredient.ofItems(Items.WHEAT, Blocks.HAY_BLOCK.asItem())` | 6 | 1.25
 | ocelots | | | | `Ingredient.ofItems(Items.COD, Items.SALMON)` | |
 | pandas | | | | `stack.isOf(Blocks.BAMBOO.asItem())` | |
 | parrots | | | | (cannot be bred) | |
 | pigs | | | | `Ingredient.ofItems(Items.CARROT, Items.POTATO, Items.BEETROOT)` | |
 | polar bears | | | | `false` | |
-| rabbits | | | | `stack.isOf(Items.CARROT) || stack.isOf(Items.GOLDEN_CARROT) || stack.isOf(Blocks.DANDELION.asItem())` | |
+| rabbits | | | | `stack.isOf(Items.CARROT) or stack.isOf(Items.GOLDEN_CARROT) or stack.isOf(Blocks.DANDELION.asItem())` | |
 | striders | | | | `Ingredient.ofItems(Items.WARPED_FUNGUS)` | |
 | turtles | | | | `stack.isOf(Blocks.SEAGRASS.asItem())` | |
-| wolves | | | | `item.isFood() && item.getFoodComponent().isMeat()` | |
+| wolves | `WolfEntity` | `initGoals` | 7 | `item.isFood() && item.getFoodComponent().isMeat()` | 8 | 1
 |=======================
